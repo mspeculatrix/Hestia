@@ -1,12 +1,16 @@
-# L298 1207 MOTOR CONTROLLER BOARD
+# L298 MOTOR CONTROLLER BOARD
 
-Dual-channel motor controller using L298 H-bridge logic control.
-
-I added the '1207' to the designation because I run it at 12V and it's good for 7A per channel.
+Dual-channel motor controller using L298 H-bridge logic control. The board I'm using doesn't have the L298 chip itself but replicates the functionality and logic with discrete components.
 
 Available on [AliExpress](https://fr.aliexpress.com/item/32818921042.html).
 
-![1207_Motor_Controller](1207_Motor_Controller.png)
+![1207_Motor_Controller](../Reference/L298_Motor_Controller.png)
+
+The controller board has independent inputs for left and right motors.
+
+There are three inputs for each channel, two binary inputs selecting direction and one PWM for speed.
+
+We're using ENA, IN1 and IN2 for the left motor and ENB, IN3 and IN4 for the right motor.
 
 ## Connections
 
@@ -68,8 +72,6 @@ Put simply, `IN1/IN3` & `IN2/IN4` control the direction, '10' means forward, '01
 |  0  |  1  |  1  | Full Reverse      |
 
 Note: The input signals float high.
-
-A typical example of  connection
 
 ## Notes
 

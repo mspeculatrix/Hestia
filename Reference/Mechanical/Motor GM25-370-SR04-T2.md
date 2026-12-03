@@ -31,3 +31,5 @@
 | G       | Yellow | Hall sensor GND      |
 | S1      | Orange | Hall sensor 1 signal |
 | S2      | Green  | Hall sensor 2 signal |
+
+Encoders have 4.7k pullups on signal lines.
